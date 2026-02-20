@@ -1,0 +1,152 @@
+.hotel-detail {
+  padding: 40px 0;
+  min-height: calc(100vh - 80px);
+}
+
+.hotel-detail-content {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+.hotel-main h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hotel-location {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.hotel-address {
+  color: #999;
+  margin-bottom: 30px;
+}
+
+.hotel-images {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.hotel-images img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.hotel-description,
+.hotel-amenities {
+  margin-bottom: 30px;
+}
+
+.hotel-description h2,
+.hotel-amenities h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.hotel-description p {
+  line-height: 1.8;
+  color: #666;
+}
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.amenity-item {
+  padding: 10px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.booking-sidebar {
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+
+.booking-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+}
+
+.price-section {
+  text-align: center;
+  margin-bottom: 25px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #eee;
+}
+
+.price {
+  font-size: 36px;
+  font-weight: bold;
+  color: #007bff;
+  display: block;
+}
+
+.price-label {
+  color: #666;
+  font-size: 14px;
+}
+
+.date-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.price-breakdown {
+  margin: 20px 0;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 5px;
+}
+
+.price-row {
+  margin-bottom: 10px;
+  color: #666;
+}
+
+.price-total {
+  font-size: 20px;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+}
+
+.btn-block {
+  width: 100%;
+  padding: 15px;
+  font-size: 18px;
+}
+
+.success-message {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+@media (max-width: 968px) {
+  .hotel-detail-content {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-sidebar {
+    position: static;
+  }
+}
